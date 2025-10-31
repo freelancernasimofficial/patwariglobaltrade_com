@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "Bash(wget:*)",
+      "Bash(python3:*)",
+      "Bash(git init:*)"
+    ]
+  },
+  "sandbox": {
+    "autoAllowBashIfSandboxed": false,
+    "enabled": false
+  }
+}
